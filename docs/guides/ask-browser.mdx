@@ -64,6 +64,8 @@ This temporary installation is for local testing. The full CaseDesk workflow in 
 
 **Show the button** — Open the sample ticket. If the button is missing, choose **View → Customise Toolbar** and look for Ask CaseDesk. Drag the button to the toolbar if available. If Safari requests website access, limit it to the sample site.
 
+Leave **Allow in Private Browsing** off. After an update, click **Reload** in Extensions and refresh the sample ticket. If Safari shows a certificate warning, stop and ask the organiser to check the secure workspace.
+
 If temporary installation is unavailable, check with your organiser. [Apple’s Safari testing instructions](https://developer.apple.com/documentation/safariservices/running-your-safari-web-extension)
 
 </TabItem>
@@ -71,7 +73,7 @@ If temporary installation is unavailable, check with your organiser. [Apple’s 
 
 ## Check that it works
 
-1. In the browser where you enabled the extension, open the [local workspace](http://127.0.0.1:8001/ask). Sign in and complete any authentication prompt. Keep that window open.
+1. In the browser where you enabled the extension, open the [Safari workspace](https://localhost:8443/ask) for Safari or the [Chrome, Edge and Firefox workspace](http://127.0.0.1:8001/ask) for those browsers. Sign in and complete any authentication prompt. Keep that window open.
 2. Open the [sample service desk ticket](http://127.0.0.1:8765/ticket.html) in a new tab in the same browser profile. Choose **Routine support** and enter **3** hours.
 3. Click the orange **A**. In **Is this request covered?**, select **Check coverage**. You should see one hour remaining under the four-hour sample agreement.
 4. Expand **Review draft report**. Change the ticket to **5** hours. The old result should clear. Check again and look for a request to approve the extra hour.
@@ -88,6 +90,7 @@ The coverage check runs in the current tab. It does not send a reply, approve ex
 | An exclamation mark or no panel | Refresh the sample ticket and click again. Browser settings pages and live service desks are outside this preview. |
 | The local page will not open | Ask your organiser to check that both local services are running on this computer. |
 | A login screen or an empty brief | Sign in to the workspace in the same profile, return to the ticket and repeat **Check coverage → Turn this into a tool**. |
+| Safari reports a missing CSRF session | Close the error tab. Reload the updated extension, sign in through the [Safari workspace](https://localhost:8443/ask) and repeat the handover from the sample ticket. |
 | The authenticator code is rejected | Check the account label and automatic time on your phone. Wait for a fresh code and enter it once. Ask the organiser for help if it still fails. |
 
 To stop using the preview, disable or remove Ask CaseDesk in your browser’s Extensions settings. If you need help, share the browser version and error text. Keep passwords, QR codes, authentication codes, other tabs and private records out of screenshots.
