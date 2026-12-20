@@ -1,0 +1,93 @@
+---
+title: Activate the Ask CaseDesk browser extension
+description: Install the local preview, show the orange toolbar button and open a sample ticket in your workspace.
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Activate the Ask CaseDesk browser extension
+
+<img src="/img/ask-casedesk.png" width="48" height="48" alt="Orange Ask CaseDesk A with a white speech bubble" />
+
+Look for the orange **A** with a white speech bubble. **Installed** means the browser has loaded the extension. **Enabled** means it can run. **Pinned** means the button stays beside the address bar.
+
+:::note Before you start
+These instructions cover the local desktop preview. Your organiser supplies the preview files and starts the sample ticket and workspace on your computer. Use only the approved package. On a managed device, ask your IT team to install it if developer options are restricted. You can use the [workspace](./ask-casedesk.md) without the extension.
+:::
+
+## Choose your browser
+
+If **Ask CaseDesk · Local preview** is already installed, skip to **Show the button** in your browser’s tab.
+
+<Tabs groupId="ask-browser">
+<TabItem value="edge" label="Microsoft Edge">
+
+1. Enter <code>edge://extensions/</code> in the address bar.
+2. On **My extensions**, switch on **Developer mode** at the bottom left.
+3. Select **Load Unpacked**. Choose the entire **Edge** folder inside **Ask CaseDesk Preview** and select **Open**.
+4. Under **From other sources**, find **Ask CaseDesk · Local preview**. Switch on the toggle at the right of its card. The separate Developer mode switch does not enable the extension.
+
+**Show the button** — Click the puzzle piece beside the address bar, just to the right of the favourites star. Find Ask CaseDesk and choose **Show in toolbar** using the eye icon or the menu beside its name.
+
+Keep the folder in place. After an approved update, select **Reload** on the extension card and refresh the sample ticket. See [Microsoft’s installation guide](https://learn.microsoft.com/en-us/microsoft-edge/extensions/getting-started/extension-sideloading).
+
+</TabItem>
+<TabItem value="firefox" label="Firefox">
+
+1. Enter <code>about:debugging#/runtime/this-firefox</code> in the address bar.
+2. Expand **Temporary Extensions** and select **Load Temporary Add-on**.
+3. Open the **Firefox** folder and select the file **manifest.json**. Check that **Ask CaseDesk · Local preview** appears under **Temporary Extensions**.
+4. If you see a warning, expand **Warning details**. Ask the organiser about unexpected permissions before continuing.
+
+**Show the button** — Click the puzzle piece at the top right of Firefox, beside the three-line menu. Select the gear beside Ask CaseDesk, then **Pin to Toolbar**. Leave private browsing and restricted site permissions unchanged. The gear on the Add-ons Manager page controls different settings.
+
+Repeat the [temporary installation](https://extensionworkshop.com/documentation/develop/temporary-installation-in-firefox/) after restarting Firefox. If the extension is still loaded, use **Reload** after an update and refresh the ticket. [Firefox toolbar help](https://support.mozilla.org/en-US/kb/extensions-button)
+
+</TabItem>
+<TabItem value="chrome" label="Chrome">
+
+1. Enter <code>chrome://extensions/</code> in the address bar.
+2. Enable **Developer mode** at the top right and select **Load unpacked**.
+3. Choose the entire Chrome preview folder containing **manifest.json**. Your organiser may label it **chromium**. Check that Ask CaseDesk is enabled.
+
+**Show the button** — Click the puzzle piece beside the address bar, then the pin beside Ask CaseDesk. Keep the folder in place. After an update, reload the extension and refresh the sample ticket. [Chrome installation help](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world)
+
+</TabItem>
+<TabItem value="safari" label="Safari on Mac">
+
+This temporary installation is for local testing. The full CaseDesk workflow in Safari is still being verified.
+
+1. Choose **Safari → Settings**. If **Developer** is missing, open **Advanced** and select **Show features for web developers**.
+2. In **Developer**, select **Add Temporary Extension**. Proceed only if you recognise the approved preview and your organisation permits unsigned extensions.
+3. Choose the **Safari** folder and select **Select**. In **Extensions**, find Ask CaseDesk under **Temporary** and enable it.
+
+**Show the button** — Open the sample ticket. If the button is missing, choose **View → Customise Toolbar** and look for Ask CaseDesk. Drag the button to the toolbar if available. If Safari requests website access, limit it to the sample site.
+
+If temporary installation is unavailable, check with your organiser. [Apple’s Safari testing instructions](https://developer.apple.com/documentation/safariservices/running-your-safari-web-extension)
+
+</TabItem>
+</Tabs>
+
+## Check that it works
+
+1. In the browser where you enabled the extension, open the [local workspace](http://127.0.0.1:8001/ask). Sign in and complete any authentication prompt. Keep that window open.
+2. Open the [sample service desk ticket](http://127.0.0.1:8765/ticket.html) in a new tab in the same browser profile. Choose **Routine support** and enter **3** hours.
+3. Click the orange **A**. In **Is this request covered?**, select **Check coverage**. You should see one hour remaining under the four-hour sample agreement.
+4. Expand **Review draft report**. Change the ticket to **5** hours. The old result should clear. Check again and look for a request to approve the extra hour.
+5. Select **Turn this into a tool**. Only the sample request type and hours go into the editable brief. In the new tab, check that **Step 1 of 6 · Outcome** mentions five hours of routine support. Follow [Write your first brief](./ask-casedesk.md#write-your-first-brief) to continue.
+
+The coverage check runs in the current tab. It does not send a reply, approve extra work or save a brief.
+
+## If something looks wrong
+
+| What you see | What to do |
+| --- | --- |
+| The logo is on the settings page only | Check the extension is enabled. Use **Show the button** above. |
+| Edge shows an inactive service worker | Try the orange button on the sample ticket. An idle status alone does not tell you whether the panel works. |
+| An exclamation mark or no panel | Refresh the sample ticket and click again. Browser settings pages and live service desks are outside this preview. |
+| The local page will not open | Ask your organiser to check that both local services are running on this computer. |
+| A login screen or an empty brief | Sign in to the workspace in the same profile, return to the ticket and repeat **Check coverage → Turn this into a tool**. |
+| The authenticator code is rejected | Check the account label and automatic time on your phone. Wait for a fresh code and enter it once. Ask the organiser for help if it still fails. |
+
+To stop using the preview, disable or remove Ask CaseDesk in your browser’s Extensions settings. If you need help, share the browser version and error text. Keep passwords, QR codes, authentication codes, other tabs and private records out of screenshots.

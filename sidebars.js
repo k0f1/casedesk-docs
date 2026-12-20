@@ -67,6 +67,8 @@ const sidebars = {
       type: 'category',
       label: 'Guides',
       items: [
+        'guides/ask-casedesk',
+        'guides/ask-browser',
         'guides/use-with-open-webui',
         'guides/intelligent-tools',
       ],
