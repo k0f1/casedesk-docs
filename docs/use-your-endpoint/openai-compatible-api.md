@@ -30,3 +30,14 @@ integration testing. A sandbox response is not live model output.
 For production, CaseDesk routes only to a verified customer-controlled
 connection. If it is unhealthy, expired, unapproved, or paused for billing,
 the request fails clearly rather than falling back to another provider.
+
+## Authentication errors
+
+If a request returns **401 Unauthorized**, open Settings for the account that
+issued the key. Check that the client uses the base URL shown for that key
+and that the key is still active. For a direct HTTP request, send the key in
+the `Authorization` header using the `Bearer` scheme.
+
+If you replaced the key, update the client before retrying. If the error
+persists, share the request time and status code with support. Leave the key
+and authorisation header out of screenshots and logs.

@@ -1,0 +1,6 @@
+/connect-your-cluster/onprem/install-agent /connect-your-cluster/dedicated-hardware 301
+/connect-your-cluster/onprem/install-agent/ /connect-your-cluster/dedicated-hardware 301
+/security/iam-scoped-credentials /connect-your-cluster/aws/guided-discovery 301
+/security/iam-scoped-credentials/ /connect-your-cluster/aws/guided-discovery 301
+/troubleshooting/unauthorized /use-your-endpoint/openai-compatible-api#authentication-errors 301
+/troubleshooting/unauthorized/ /use-your-endpoint/openai-compatible-api#authentication-errors 301
