@@ -1,21 +1,12 @@
 ---
 sidebar_position: 2
+description: Follow a model connection from endpoint verification through a connected trial to paid production traffic.
 ---
 
 # How It Works
 
 CaseDesk helps a software team move from a clear use case to a governed API
 connection without making CaseDesk the payer for runtime capacity.
-
-## Developer Sandbox
-
-1. Create an account.
-2. Open the Developer Sandbox from the connection flow.
-3. Use the separate test URL and `cd_test_...` credential from Settings.
-4. Confirm that your SDK can authenticate and send a compatible request.
-
-The response is deterministic, so the sandbox proves integration rather than
-model quality or GPU performance.
 
 ## Connected Trial
 
@@ -36,3 +27,5 @@ kept in place. Add prepaid CaseDesk credit for the control-plane service while
 your cloud or model provider bills runtime use directly.
 
 For integration examples, see [Use Your Endpoint](/use-your-endpoint/openai-compatible-api).
+
+See [how CaseDesk routes requests](/deploy-a-model/routing-pool) to check which connection can serve a model and what happens if it becomes unavailable.
