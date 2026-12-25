@@ -18,7 +18,7 @@ const config = {
   organizationName: 'k0f1',
   projectName: 'casedesk-docs',
 
-  onBrokenLinks: 'warn',
+  onBrokenLinks: 'throw',
 
   i18n: {
     defaultLocale: 'en',
